@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fr" data-s="2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Papa Soula DIANE · Portfolio Support IT, Réseaux &amp; Systèmes</title>
+<meta name="claude:search" content="Portfolio éditorial d’un technicien support IT, réseaux et systèmes basé à Dakar. Fond papier crème, titres en serif, touches de terminal et schéma réseau animé. Projets Windows Server, Cisco OSPF, VLAN, câblage.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;height:auto}
+*{box-sizing:border-box}
+[data-s="2"]{--bg:#f6f1e9;--fg:#1c1a17;--mut:#6b655b;--ac:#c2410c;--ac2:#1c1a17;--card:transparent;--line:#d9d0c2;--r:0px;--font:"Inter",system-ui,sans-serif;--head:Georgia,"Times New Roman",serif}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 var(--font);overflow-x:hidden;transition:background .5s,color .5s}
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.bg i{position:absolute;border-radius:50%;filter:blur(90px);opacity:0;transition:opacity .6s}
+.bg .o1{width:46vw;height:46vw;left:-8vw;top:-10vw;background:var(--ac)}
+.bg .o2{width:42vw;height:42vw;right:-10vw;top:25vh;background:var(--ac2)}
+.bg .o3{width:38vw;height:38vw;left:30vw;bottom:-18vw;background:#5b6cff}
+main,nav,footer{position:relative;z-index:1}
+.wrap{max-width:1080px;margin:0 auto;padding:0 6vw}
+nav{display:flex;justify-content:space-between;padding:26px 6vw;max-width:1080px;margin:0 auto;align-items:center}
+nav b{font-family:var(--head);font-size:1.1rem}
+nav span{color:var(--mut);font-size:.88rem}
+.hero{min-height:84vh;display:flex;flex-direction:column;justify-content:center}
+.kick{color:var(--ac);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+h1{font-family:var(--head);font-size:clamp(2.7rem,9vw,6.4rem);line-height:1;margin:.25em 0 .3em;letter-spacing:-.03em}
+[data-s="2"] h1{font-weight:400}[data-s="2"] h1 em{color:var(--ac)}
+.lead{max-width:640px;color:var(--mut);font-size:1.12rem}
+.cta{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+.cta a{padding:13px 26px;text-decoration:none;font-weight:600;border-radius:calc(var(--r)*.7);border:1px solid var(--line);color:var(--fg);transition:.3s}
+.cta a.p{background:var(--ac);color:var(--bg);border-color:var(--ac)}
+[data-s="2"] .cta a.p{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.cta a:hover{transform:translateY(-3px)}
+section{padding:70px 0}
+h2{font-family:var(--head);font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 34px;letter-spacing:-.02em}
+h2 small{display:block;color:var(--ac);font:600 .75rem var(--font);letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+.stats{display:flex;gap:40px;flex-wrap:wrap;margin-top:44px}
+.stats b{display:block;font:700 2.6rem var(--head);color:var(--ac)}
+.stats span{color:var(--mut);font-size:.85rem}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;counter-reset:n}
+.c{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:.35s;counter-increment:n}
+.c:hover{transform:translateY(-6px);border-color:var(--ac)}
+.c h3{margin:0 0 8px;font:600 1.1rem var(--head)}
+.c p{margin:0;color:var(--mut);font-size:.94rem}
+.c em{display:inline-block;margin:12px 6px 0 0;font:600 .72rem var(--font);font-style:normal;color:var(--ac);letter-spacing:.04em}
+[data-s="2"] .g{grid-template-columns:1fr;gap:0}
+[data-s="2"] .c{display:grid;grid-template-columns:70px 1fr 1.6fr;gap:20px;align-items:baseline;border:0;border-top:1px solid var(--line);padding:26px 0;transform:none!important}
+[data-s="2"] .c::before{content:"0" counter(n);font:400 1.5rem var(--head);color:var(--ac)}
+[data-s="2"] .c h3{font:400 1.45rem var(--head);margin:0}
+[data-s="2"] .c em{margin:8px 10px 0 0}
+[data-s="2"] .c div{grid-column:3}
+@media(max-width:700px){[data-s="2"] .c{grid-template-columns:44px 1fr}[data-s="2"] .c div{grid-column:2}}
+.tl{display:grid;gap:14px}
+.tl .c{display:grid;grid-template-columns:150px 1fr;gap:18px}
+.tl .c::before{content:none!important}
+.tl small{color:var(--ac);font-weight:600}
+[data-s="2"] .tl .c{grid-template-columns:150px 1fr}
+@media(max-width:700px){.tl .c,[data-s="2"] .tl .c{grid-template-columns:1fr}}
+.ct{display:flex;gap:14px;flex-wrap:wrap}
+.ct a{flex:1;min-width:220px;text-decoration:none;color:inherit}
+footer{text-align:center;padding:50px 6vw 120px;color:var(--mut);font-size:.85rem}
+
+.mono,.c em,.kick,.term,nav span{font-family:"JetBrains Mono","Fira Code",Consolas,monospace}
+#bgnet{position:fixed;inset:0;z-index:0;pointer-events:none}
+.live{display:inline-flex;align-items:center;gap:8px;font:600 .78rem "JetBrains Mono",Consolas,monospace;color:var(--mut);margin-bottom:22px}
+.live i{width:9px;height:9px;border-radius:50%;background:#1f9d55;box-shadow:0 0 0 0 rgba(31,157,85,.6);animation:pl 2s infinite}
+@keyframes pl{70%{box-shadow:0 0 0 10px rgba(31,157,85,0)}100%{box-shadow:0 0 0 0 rgba(31,157,85,0)}}
+.term{margin-top:34px;max-width:520px;border:1px solid var(--line);border-left:3px solid var(--ac);padding:14px 18px;font-size:.84rem;color:var(--mut);background:rgba(255,255,255,.35)}
+.term b{color:var(--ac);font-weight:600}
+.cur{display:inline-block;width:.55em;height:1em;background:var(--ac);vertical-align:-2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.net{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;overflow-x:auto}
+.net svg{display:block;min-width:720px;width:100%;height:auto}
+.net text{font:500 12px "JetBrains Mono",Consolas,monospace;fill:var(--mut)}
+.net .t{fill:var(--fg);font-weight:600}
+.cap{color:var(--mut);font-size:.88rem;margin-top:14px}
+
+.cli{background:#1c1a17;color:#efe8dc;border-radius:6px;padding:20px 22px;font:.82rem/1.7 "JetBrains Mono",Consolas,monospace;overflow-x:auto;white-space:pre;margin:0;min-height:250px}
+.cli b{color:#f97316;font-weight:600}.cli i{color:#8f877a;font-style:normal}.cli u{text-decoration:none;color:#4ade80}
+.tabs{display:flex;gap:6px;margin:26px 0 10px;flex-wrap:wrap}
+.tabs button{font:600 .8rem "JetBrains Mono",Consolas,monospace;padding:8px 16px;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer;transition:.25s}
+.tabs button.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.cli[hidden]{display:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.two h3{font:400 1.5rem var(--head);margin:0 0 12px;color:var(--ac)}
+.two p{color:var(--mut);margin:0 0 14px}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:10px}}
+
+.ic{width:1.1em;height:1.1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.18em}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar nav{padding-top:14px;padding-bottom:14px;gap:8px 20px;flex-wrap:wrap}
+.links{display:flex;gap:4px;overflow-x:auto;max-width:100%}
+.links a{display:flex;align-items:center;gap:6px;padding:8px 10px;color:var(--mut);text-decoration:none;font-size:.86rem;white-space:nowrap;border-bottom:2px solid transparent;transition:.2s}
+.links a:hover{color:var(--fg)}.links a.on{color:var(--fg);border-color:var(--ac)}
+section[id]{scroll-margin-top:80px}
+section+section>.wrap{position:relative}
+section+section>.wrap::before{content:"";position:absolute;left:6vw;right:6vw;top:-70px;border-top:1px solid var(--line)}
+section+section>.wrap::after{content:"";position:absolute;left:6vw;width:48px;top:-71px;border-top:3px solid var(--ac)}
+h2 small .ic{width:15px;height:15px;margin-right:8px}
+h3 .ic{color:var(--ac);width:20px;height:20px;margin-right:10px;vertical-align:-.15em}
+.cta a{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 20px;border-radius:3px;border-color:var(--fg);transition:background-color .25s,color .25s,border-color .25s,transform .25s}
+.cta a:hover{transform:translateY(-2px)}
+[data-s="2"] .cta a.p:hover{background:var(--ac);border-color:var(--ac)}
+.cta a:not(.p):hover{color:var(--ac);border-color:var(--ac)}
+.cta a:active,.tabs button:active{transform:translateY(0)}
+.go{opacity:.55;transition:.25s}a:hover>.go{opacity:1;transform:translateX(3px)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.tabs button{display:inline-flex;align-items:center;gap:8px;min-height:44px;border-radius:3px}
+.tabs button:hover:not(.on){color:var(--ac);border-color:var(--ac);transform:translateY(-1px)}
+.tabs button.on{box-shadow:inset 0 -3px var(--ac)}
+[data-s="2"] .c em,.c em{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:3px;padding:3px 9px;margin:10px 6px 0 0;transition:border-color .25s}
+.c:hover em{border-color:var(--ac)}
+[data-s="2"] .c{transition:border-color .25s,box-shadow .25s}
+[data-s="2"] .c:hover{box-shadow:inset 0 1px var(--ac)}
+[data-s="2"] .ct{display:grid;grid-template-columns:1fr;gap:0}
+[data-s="2"] .ct a.c{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;min-width:0;overflow-wrap:anywhere}
+.ct .go{width:22px;height:22px;color:var(--ac)}.ct p{margin-right:auto}
+.cli{border-left:3px solid var(--ac)}
+.rv{opacity:0;transform:translateY(12px)}.rv.in{opacity:1;transform:none;transition:opacity .5s,transform .5s}
+@media(max-width:800px){.bar nav span{display:none}.links{width:100%}}
+@media(max-width:560px){.cta a{width:100%}.tabs button{flex:1;justify-content:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></symbol><symbol id="i-app-window" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2" /> <path d="M10 4v4" /> <path d="M2 8h20" /> <path d="M6 4v4" /></symbol><symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /></symbol><symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></symbol><symbol id="i-brick-wall" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M12 9v6" /> <path d="M16 15v6" /> <path d="M16 3v6" /> <path d="M3 15h18" /> <path d="M3 9h18" /> <path d="M8 15v6" /> <path d="M8 3v6" /></symbol><symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /> <rect width="20" height="14" x="2" y="6" rx="2" /></symbol><symbol id="i-cable" viewBox="0 0 24 24"><path d="M17 21v-2a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1" /> <path d="M19 15V6.5a1 1 0 0 0-7 0v11a1 1 0 0 1-7 0V9" /> <path d="M21 21v-2h-4" /> <path d="M3 5h4V3" /> <path d="M7 5a1 1 0 0 1 1 1v1a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1V3" /></symbol><symbol id="i-code-xml" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4" /> <path d="m6 8-4 4 4 4" /> <path d="m14.5 4-5 16" /></symbol><symbol id="i-cpu" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="4" rx="2" /> <rect width="6" height="6" x="9" y="9" rx="1" /> <path d="M15 2v2" /> <path d="M15 20v2" /> <path d="M2 15h2" /> <path d="M2 9h2" /> <path d="M20 15h2" /> <path d="M20 9h2" /> <path d="M9 2v2" /> <path d="M9 20v2" /></symbol><symbol id="i-ethernet-port" viewBox="0 0 24 24"><path d="m15 20 3-3h2a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2l3 3z" /> <path d="M6 8v1" /> <path d="M10 8v1" /> <path d="M14 8v1" /> <path d="M18 8v1" /></symbol><symbol id="i-folder-git-2" viewBox="0 0 24 24"><path d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5" /> <circle cx="13" cy="12" r="2" /> <path d="M18 19c-2.8 0-5-2.2-5-5v8" /> <circle cx="20" cy="19" r="2" /></symbol><symbol id="i-folder-lock" viewBox="0 0 24 24"><rect width="8" height="5" x="14" y="17" rx="1" /> <path d="M10 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v2.5" /> <path d="M20 17v-2a2 2 0 1 0-4 0v2" /></symbol><symbol id="i-folder-tree" viewBox="0 0 24 24"><path d="M20 10a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-2.5a1 1 0 0 1-.8-.4l-.9-1.2A1 1 0 0 0 15 3h-2a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z" /> <path d="M20 21a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-2.9a1 1 0 0 1-.88-.55l-.42-.85a1 1 0 0 0-.92-.6H13a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z" /> <path d="M3 5a2 2 0 0 0 2 2h3" /> <path d="M3 3v13a2 2 0 0 0 2 2h3" /></symbol><symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /> <path d="M9 18c-4.51 2-5-2-7-2" /></symbol><symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /> <path d="M22 10v6" /> <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></symbol><symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z" /> <path d="M21 16v2a4 4 0 0 1-4 4h-5" /></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /> <path d="M7 11V7a5 5 0 0 1 10 0v4" /></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2" /> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></symbol><symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol><symbol id="i-network" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1" /> <rect x="2" y="16" width="6" height="6" rx="1" /> <rect x="9" y="2" width="6" height="6" rx="1" /> <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" /> <path d="M12 12V8" /></symbol><symbol id="i-radar" viewBox="0 0 24 24"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34" /> <path d="M4 6h.01" /> <path d="M2.29 9.62A10 10 0 1 0 21.31 8.35" /> <path d="M16.24 7.76A6 6 0 1 0 8.23 16.67" /> <path d="M12 18h.01" /> <path d="M17.99 11.66A6 6 0 0 1 15.77 16.67" /> <circle cx="12" cy="12" r="2" /> <path d="m13.41 10.59 5.66-5.66" /></symbol><symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3" /> <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /> <circle cx="18" cy="5" r="3" /></symbol><symbol id="i-router" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="14" rx="2" /> <path d="M6.01 18H6" /> <path d="M10.01 18H10" /> <path d="M15 10v4" /> <path d="M17.84 7.17a4 4 0 0 0-5.66 0" /> <path d="M20.66 4.34a8 8 0 0 0-11.31 0" /></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" /> <path d="m21.854 2.147-10.94 10.939" /></symbol><symbol id="i-server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2" ry="2" /> <rect width="20" height="8" x="2" y="14" rx="2" ry="2" /> <line x1="6" x2="6.01" y1="6" y2="6" /> <line x1="6" x2="6.01" y1="18" y2="18" /></symbol><symbol id="i-settings-2" viewBox="0 0 24 24"><path d="M20 7h-9" /> <path d="M14 17H5" /> <circle cx="17" cy="17" r="3" /> <circle cx="7" cy="7" r="3" /></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol><symbol id="i-terminal" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5" /> <line x1="12" x2="20" y1="19" y2="19" /></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" /></symbol><symbol id="i-waypoints" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2.5" /> <path d="m10.2 6.3-3.9 3.9" /> <circle cx="4.5" cy="12" r="2.5" /> <path d="M7 12h10" /> <circle cx="19.5" cy="12" r="2.5" /> <path d="m13.8 17.7 3.9-3.9" /> <circle cx="12" cy="19.5" r="2.5" /></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" /></symbol></svg>
+<canvas id="bgnet"></canvas>
+<header class="bar"><nav aria-label="Navigation principale"><b>P. S. DIANE</b><div class="links"><a href="#reseau"><svg class="ic" aria-hidden="true"><use href="#i-network"/></svg>Réseau</a><a href="#projets"><svg class="ic" aria-hidden="true"><use href="#i-folder-git-2"/></svg>Projets</a><a href="#competences"><svg class="ic" aria-hidden="true"><use href="#i-cpu"/></svg>Compétences</a><a href="#parcours"><svg class="ic" aria-hidden="true"><use href="#i-route"/></svg>Parcours</a><a href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Contact</a></div><span><svg class="ic" aria-hidden="true"><use href="#i-map-pin"/></svg>Dakar, Sénégal</span></nav></header>
+<main>
+<div class="wrap hero">
+<div class="live"><i></i>Disponible dès fin décembre 2026 · Dakar</div>
+<div class="kick">Support IT · Réseaux · Systèmes</div>
+<h1>Papa Soula<br><em>DIANE</em></h1>
+<p class="lead">Technicien informatique, major de promotion. Je câble, configure, dépanne et déploie des infrastructures qui tiennent la route, du bureau à l’usine.</p>
+<div class="cta"><a class="p" href="#projets"><svg class="ic" aria-hidden="true"><use href="#i-folder-git-2"/></svg>Voir mes projets<svg class="ic go" aria-hidden="true"><use href="#i-arrow-down"/></svg></a><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=dianepapa97@gmail.com&amp;su=Prise%20de%20contact%20via%20votre%20portfolio" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>M’écrire<svg class="ic go" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><a href="https://github.com/Suulaa" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub<svg class="ic go" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></div>
+<div class="term"><i style="color:var(--mut)"># illustration</i><br><b>ZG-RTR#</b> show ip ospf neighbor<br>10.10.20.2 &nbsp;FULL/BDR &nbsp;Gi0/1 &nbsp;<span style="color:#1f9d55">● adjacence établie</span><br><b>FGT-SON #</b> get system status <span class="cur"></span></div>
+<div class="stats"><div><b>14,99</b><span>moyenne /20, licence</span></div><div><b>7</b><span>projets de laboratoire documentés</span></div><div><b>2022</b><span>domaine Windows Server complet</span></div></div>
+</div>
+
+<section id="reseau"><div class="wrap">
+<h2><small><svg class="ic" aria-hidden="true"><use href="#i-network"/></svg>Infrastructure</small>Architecture d’entreprise multi-sites <span style="color:var(--mut);font-size:.55em">· en cours</span></h2>
+<div class="net"><svg viewBox="0 0 1000 300" role="img" aria-label="Architecture multi-sites avec pare-feu, cœur redondant, DMZ et VPN IPsec">
+<defs>
+<g id="sw"><rect x="-28" y="-16" width="56" height="32" rx="3"/><path d="M-14 -5h24l-5-4M10-5l-5 4M14 5h-24l5-4M-10 5l5 4" stroke="var(--ac)" fill="none"/></g>
+<g id="rt"><circle r="19"/><path d="M-11 0h22M0-11v22M-11 0l4-4M-11 0l4 4M11 0l-4-4M11 0l-4 4M0-11l-4 4M0-11l4 4M0 11l-4-4M0 11l4-4" stroke="var(--ac)" fill="none"/></g>
+<g id="fw"><rect x="-27" y="-19" width="54" height="38"/><path d="M-27-6h54M-27 7h54M-9-19v13M9-6v13M-9 7v12" stroke="var(--ac)" fill="none"/></g>
+</defs>
+<g stroke="var(--fg)" stroke-width="1.4" fill="none" opacity=".55">
+<path d="M110 52V106M136 118L302 94M136 130L302 196M330 112V180M358 94L492 138M358 196L492 152M548 138L682 94M548 152L682 196M110 146V228M905 169V222"/>
+</g>
+<path id="tun" d="M138 110C300-20 820-20 905 128" fill="none" stroke="var(--ac)" stroke-width="2" stroke-dasharray="6 7"/>
+<g stroke="var(--fg)" stroke-width="1.6" fill="var(--bg)">
+<use href="#fw" x="110" y="126"/><use href="#sw" x="330" y="96"/><use href="#sw" x="330" y="196"/><use href="#sw" x="520" y="146"/><use href="#sw" x="710" y="94"/><use href="#sw" x="710" y="196"/><use href="#rt" x="905" y="150"/><use href="#sw" x="905" y="244"/>
+<rect x="84" y="228" width="52" height="40"/><path d="M92 240h36M92 250h36M92 260h36" stroke="var(--ac)"/>
+<ellipse cx="110" cy="34" rx="44" ry="18"/>
+</g>
+<circle r="5" fill="var(--ac)"><animateMotion dur="3.6s" repeatCount="indefinite" path="M138 110C300-20 820-20 905 128"/></circle>
+<circle r="5" fill="var(--ac)" opacity=".5"><animateMotion dur="3.6s" begin="-1.8s" repeatCount="indefinite" path="M138 110C300-20 820-20 905 128"/></circle>
+<text x="110" y="38" text-anchor="middle">Internet</text>
+<text class="t" x="110" y="170">FortiGate</text><text x="56" y="168" text-anchor="end">WAN</text>
+<text class="t" x="110" y="286" text-anchor="middle">DMZ</text>
+<text class="t" x="330" y="70" text-anchor="middle">Core-SW1</text><text class="t" x="330" y="236" text-anchor="middle">Core-SW2</text>
+<text x="344" y="150">HSRP</text><text x="420" y="100">OSPF</text>
+<text class="t" x="520" y="186" text-anchor="middle">Distribution</text>
+<text class="t" x="710" y="68" text-anchor="middle">Access-SW1</text><text class="t" x="710" y="236" text-anchor="middle">Access-SW2</text>
+<text x="710" y="130" text-anchor="middle">VLAN 10 · 20 · 30</text>
+<text class="t" x="905" y="190" text-anchor="middle">R-Agence</text><text class="t" x="905" y="284" text-anchor="middle">SW-Agence</text>
+<text x="520" y="22" text-anchor="middle" style="fill:var(--ac)">Tunnel IPsec site-à-site</text>
+</svg></div>
+<p class="cap">Mon projet GitHub, en cours de construction dans Packet Tracer : l’architecture cible compte un siège en trois niveaux (cœur redondant en HSRP et OSPF, distribution, accès), une DMZ derrière le pare-feu et un VPN IPsec vers une agence.</p>
+<div class="tabs" id="tabs" role="tablist" aria-label="Équipement"><button class="on" data-t="0" role="tab" aria-selected="true"><svg class="ic" aria-hidden="true"><use href="#i-router"/></svg>Routeur</button><button data-t="1" role="tab" aria-selected="false"><svg class="ic" aria-hidden="true"><use href="#i-ethernet-port"/></svg>Switch</button><button data-t="2" role="tab" aria-selected="false"><svg class="ic" aria-hidden="true"><use href="#i-brick-wall"/></svg>FortiGate</button></div>
+<pre class="cli"><b>Core-SW1#</b> show standby brief
+<i>                     P indicates configured to preempt</i>
+Interface   Grp  Pri P State   Active    Standby
+Vl10         10  110 P Active  local     10.10.10.3
+<b>Core-SW1#</b> show ip ospf neighbor
+Neighbor ID  Pri  State     Dead Time  Address     Interface
+10.0.0.2       1  <u>FULL</u>/DR   00:00:33   10.0.12.2   Gi0/1
+10.0.0.3       1  <u>FULL</u>/BDR  00:00:38   10.0.13.2   Gi0/2</pre>
+<pre class="cli" hidden><b>Access-SW1#</b> show interfaces trunk
+Port   Mode  Encapsulation  Status    Native vlan
+Gi0/1  on    802.1q         <u>trunking</u> 1
+<b>Access-SW1#</b> show vlan brief
+10   COMPTA       active   Fa0/1, Fa0/2
+20   DIRECTION    active   Fa0/3
+30   INFORMATIQUE active   Fa0/4</pre>
+<pre class="cli" hidden><b>FGT-HQ #</b> diagnose vpn ike gateway list
+name: VPN-AGENCE
+status: <u>established</u>
+<b>FGT-HQ #</b> show firewall policy 3
+    set srcintf "dmz"
+    set dstintf "wan1"
+    set action accept
+<b>FGT-HQ #</b> get router info ospf neighbor</pre>
+<p class="cap" style="margin-top:10px">Exemples illustratifs de commandes de vérification sur équipements Cisco et FortiGate.</p>
+</div></section>
+
+<section id="projets"><div class="wrap">
+<h2><small><svg class="ic" aria-hidden="true"><use href="#i-folder-git-2"/></svg>Réalisations</small>Projets choisis</h2>
+<div class="g">
+<div class="c"><h3><svg class="ic" aria-hidden="true"><use href="#i-network"/></svg>Architecture multi-sites <span style="color:var(--mut);font-size:.7em">(en cours)</span></h3><div><p>Projet GitHub sous Packet Tracer : siège en trois niveaux, VLAN et trunks, HSRP et OSPF, DMZ derrière un pare-feu et VPN IPsec site à site vers une agence.</p><em><svg class="ic" aria-hidden="true"><use href="#i-network"/></svg>HSRP</em><em><svg class="ic" aria-hidden="true"><use href="#i-router"/></svg>OSPF</em><em><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>IPSEC</em></div></div>
+<div class="c"><h3><svg class="ic" aria-hidden="true"><use href="#i-router"/></svg>Interconnexion d’un bureau distant</h3><div><p>Un bureau éloigné, jamais raccordé au réseau, a été interconnecté grâce à ma proposition, retenue comme la plus rapide, la moins coûteuse et la plus performante.</p><em><svg class="ic" aria-hidden="true"><use href="#i-cable"/></svg>RÉSEAU</em><em><svg class="ic" aria-hidden="true"><use href="#i-waypoints"/></svg>SD-WAN</em></div></div>
+<div class="c"><h3><svg class="ic" aria-hidden="true"><use href="#i-server"/></svg>Domaine Windows Server 2022</h3><div><p>Projet de stage en environnement virtualisé : Active Directory (en partie en PowerShell), DNS, DHCP, intranet IIS, groupes de sécurité et intégration de deux postes clients.</p><em><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>ACTIVE DIRECTORY</em><em><svg class="ic" aria-hidden="true"><use href="#i-terminal"/></svg>POWERSHELL</em></div></div>
+<div class="c"><h3><svg class="ic" aria-hidden="true"><use href="#i-folder-lock"/></svg>Partage de fichiers &amp; GPO</h3><div><p>Dossiers par service avec permissions NTFS et stratégie de groupe appliquée aux postes du domaine.</p><em><svg class="ic" aria-hidden="true"><use href="#i-folder-lock"/></svg>NTFS</em><em><svg class="ic" aria-hidden="true"><use href="#i-settings-2"/></svg>GPO</em></div></div>
+<div class="c"><h3><svg class="ic" aria-hidden="true"><use href="#i-shield-check"/></svg>Sécurité du réseau (home lab)</h3><div><p>Sept projets documentés sur GitHub : VLAN, DHCP et DNS, durcissement SSH et iptables, Active Directory, Wireshark et Nmap, SIEM Splunk, IDS Suricata, scanner réseau en Python. Un pentest sous Kali est en cours.</p><em><svg class="ic" aria-hidden="true"><use href="#i-activity"/></svg>SPLUNK</em><em><svg class="ic" aria-hidden="true"><use href="#i-radar"/></svg>SURICATA</em></div></div>
+<div class="c"><h3><svg class="ic" aria-hidden="true"><use href="#i-brick-wall"/></svg>FortiGate &amp; FortiClient</h3><div><p>Configuration du FortiGate sur une infrastructure SD-WAN au sein du service informatique, et configuration de FortiClient.</p><em><svg class="ic" aria-hidden="true"><use href="#i-brick-wall"/></svg>FORTIGATE</em><em><svg class="ic" aria-hidden="true"><use href="#i-shield-check"/></svg>FORTICLIENT</em></div></div>
+</div>
+</div></section>
+
+<section id="stage"><div class="wrap">
+<h2><small><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg>Stage SONACOS</small>Sur le terrain et en projet</h2>
+<div class="two">
+<div><h3><svg class="ic" aria-hidden="true"><use href="#i-wrench"/></svg>La pratique</h3><p>J’ai serti et testé des câbles RJ45, posé des prises murales et des goulottes, installé des bureaux complets, configuré des switchs et des imprimantes réseau, puis assuré la maintenance des postes, la gestion de Microsoft 365, des comptes Active Directory et la configuration du FortiGate.</p><p>Quand un étage entier a perdu le réseau, j’ai suivi une démarche du câble à la configuration et trouvé un trunk mal branché entre deux switchs. Ma proposition pour interconnecter un bureau éloigné a été retenue.</p></div>
+<div><h3><svg class="ic" aria-hidden="true"><use href="#i-folder-tree"/></svg>Le projet</h3><p>J’ai mis en place, dans un environnement virtualisé, un domaine Windows Server 2022 : contrôleur de domaine, unités d’organisation, utilisateurs et groupes, DNS en zones directe et inversée, étendue DHCP, intranet IIS, partage de fichiers sécurisé par groupe, stratégie de groupe, puis intégration de deux postes au domaine.</p><p>J’ai documenté chaque étape dans mon rapport de stage.</p></div>
+</div>
+</div></section>
+
+<section id="competences"><div class="wrap">
+<h2><small><svg class="ic" aria-hidden="true"><use href="#i-cpu"/></svg>Expertise</small>Compétences</h2>
+<div class="g">
+<div class="c"><h3><svg class="ic" aria-hidden="true"><use href="#i-router"/></svg>Réseaux</h3><div><p>Cisco (OSPF, VLAN, trunks, ACL), switchs, câblage, VPN IPsec, interconnexion de sites.</p><em><svg class="ic" aria-hidden="true"><use href="#i-ethernet-port"/></svg>CISCO IOS</em></div></div>
+<div class="c"><h3><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>Sécurité réseau</h3><div><p>FortiGate, configuration FortiClient, SIEM Splunk, IDS Suricata, bases de pentest.</p><em><svg class="ic" aria-hidden="true"><use href="#i-brick-wall"/></svg>FORTINET</em></div></div>
+<div class="c"><h3><svg class="ic" aria-hidden="true"><use href="#i-server"/></svg>Systèmes</h3><div><p>Windows Server, Active Directory, IIS, GPO, PowerShell, SQL Server.</p><em><svg class="ic" aria-hidden="true"><use href="#i-app-window"/></svg>WINDOWS</em></div></div>
+<div class="c"><h3><svg class="ic" aria-hidden="true"><use href="#i-headset"/></svg>Support &amp; code</h3><div><p>Help desk, JIRA, AnyDesk, TeamViewer, Microsoft 365. PHP, JavaScript, React, Python.</p><em><svg class="ic" aria-hidden="true"><use href="#i-headset"/></svg>SUPPORT</em></div></div>
+</div>
+</div></section>
+
+<section id="parcours"><div class="wrap">
+<h2><small><svg class="ic" aria-hidden="true"><use href="#i-route"/></svg>Trajectoire</small>Parcours</h2>
+<div class="tl">
+<div class="c"><small>Sept. – déc. 2026</small><div><h3><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg>Stage, Service Informatique SONACOS Ziguinchor</h3><p>Support utilisateurs, câblage, comptes AD, configuration du FortiGate, interconnexion d’un bureau distant, projet de domaine Windows Server 2022.</p></div></div>
+<div class="c"><small>Oct. – déc. 2025</small><div><h3><svg class="ic" aria-hidden="true"><use href="#i-code-xml"/></svg>Développeur Full-Stack, SEN FIBEM</h3><p>Applications web au sein d’une équipe projet.</p></div></div>
+<div class="c"><small>2025</small><div><h3><svg class="ic" aria-hidden="true"><use href="#i-graduation-cap"/></svg>Licence Informatique Appliquée à la Gestion des Entreprises</h3><p>ISM Ziguinchor, major de promotion.</p></div></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2><small><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>Contact</small>Travaillons ensemble</h2>
+<div class="ct">
+<a class="c" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=dianepapa97@gmail.com&amp;su=Prise%20de%20contact%20via%20votre%20portfolio" target="_blank" rel="noopener"><h3><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Email</h3><p>dianepapa97@gmail.com</p><svg class="ic go" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+<a class="c" href="https://github.com/Suulaa" target="_blank" rel="noopener"><h3><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</h3><p>github.com/Suulaa</p><svg class="ic go" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+</div>
+</div></section>
+</main>
+<footer>© 2026 Papa Soula DIANE</footer>
+<script>
+(function(){var c=document.getElementById("bgnet"),x=c.getContext("2d"),N=[],P=[],W,H,ink,ac,rm=matchMedia("(prefers-reduced-motion:reduce)").matches,D=150;
+function init(){var cs=getComputedStyle(document.documentElement);ink=cs.getPropertyValue("--fg").trim();ac=cs.getPropertyValue("--ac").trim();W=c.width=innerWidth;H=c.height=innerHeight;N=[];var n=Math.round(W*H/20000);for(var i=0;i<n;i++)N.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.2,vy:(Math.random()-.5)*.2,h:Math.random()<.16})}
+function dist(a,b){var dx=a.x-b.x,dy=a.y-b.y;return Math.sqrt(dx*dx+dy*dy)}
+function draw(){x.clearRect(0,0,W,H);x.strokeStyle=ink;x.fillStyle=ink;x.lineWidth=1;
+for(var i=0;i<N.length;i++){var a=N[i];if(!rm){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1}
+for(var j=i+1;j<N.length;j++){var b=N[j],d=dist(a,b);if(d<D){x.globalAlpha=.16*(1-d/D);x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}}
+x.globalAlpha=.32;N.forEach(function(a){if(a.h){x.strokeRect(a.x-5,a.y-4,10,8);x.beginPath();x.moveTo(a.x-2,a.y);x.lineTo(a.x+2,a.y);x.stroke()}else{x.beginPath();x.arc(a.x,a.y,2,0,6.3);x.fill()}});
+if(!rm&&P.length<14&&Math.random()<.05){var a=N[Math.floor(Math.random()*N.length)],b=N[Math.floor(Math.random()*N.length)];if(a!==b&&dist(a,b)<D)P.push({a:a,b:b,p:0})}
+x.fillStyle=ac;x.globalAlpha=.9;P=P.filter(function(q){q.p+=.02;x.beginPath();x.arc(q.a.x+(q.b.x-q.a.x)*q.p,q.a.y+(q.b.y-q.a.y)*q.p,3,0,6.3);x.fill();return q.p<1});x.fillStyle=ink;
+if(!rm)requestAnimationFrame(draw)}
+init();draw();addEventListener("resize",function(){init();if(rm)draw()})})();
+var cl=document.querySelectorAll(".cli");document.querySelectorAll("#tabs button").forEach(function(b){b.onclick=function(){document.querySelectorAll("#tabs button").forEach(function(x){x.classList.toggle("on",x===b)});cl.forEach(function(p,i){p.hidden=i!=b.dataset.t})}});
+
+var tb=[].slice.call(document.querySelectorAll("#tabs button"));
+tb.forEach(function(b,i){b.addEventListener("click",function(){tb.forEach(function(o){o.setAttribute("aria-selected",o===b)})});
+b.addEventListener("keydown",function(e){var d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){var n=tb[(i+d+tb.length)%tb.length];n.focus();n.click()}})});
+var nl=[].slice.call(document.querySelectorAll(".links a"));
+function spy(){var cur="";nl.forEach(function(a){var t=document.querySelector(a.getAttribute("href"));if(t.getBoundingClientRect().top<innerHeight*.4)cur=a});
+if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur=nl[nl.length-1];
+nl.forEach(function(a){a.classList.toggle("on",a===cur)})}
+addEventListener("scroll",spy,{passive:true});spy();
+if("IntersectionObserver"in window&&!matchMedia("(prefers-reduced-motion:reduce)").matches){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})});
+document.querySelectorAll("section h2,section .c,.net,.two>div").forEach(function(el){el.classList.add("rv");io.observe(el)})}
+</script>
+</body>
+</html>
